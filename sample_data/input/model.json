@@ -1,0 +1,1 @@
+{"start": ["Received"], "end": ["Closed"], "allowed": [["Received", "Verified"], ["Verified", "Assessed"], ["Assessed", "Approved"], ["Assessed", "Verified"], ["Approved", "Disbursed"], ["Disbursed", "Closed"], ["Assessed", "Rejected"], ["Rejected", "Closed"]], "mandatory": ["Received", "Verified", "Assessed"]}

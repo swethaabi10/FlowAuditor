@@ -1,0 +1,7 @@
+services:
+  auditor:
+    build: .
+    volumes:
+      - ${INPUT_DIR:-./sample_data/input}:/data/in:ro
+      - ${OUTPUT_DIR:-./out}:/data/out
+    command: ["/data/in", "/data/out"]

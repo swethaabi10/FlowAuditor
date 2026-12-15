@@ -1,0 +1,132 @@
+{
+ "bottleneck": {
+  "from": "Received",
+  "to": "Verified"
+ },
+ "cases": 84,
+ "closed_cases": 80,
+ "conformance": {
+  "conforming_cases": 68,
+  "violations": {
+   "bad_start": 10,
+   "bad_transition": 27,
+   "missing_mandatory": 5
+  }
+ },
+ "dfg": [
+  {
+   "count": 1,
+   "from": "Approved",
+   "mean_wait_s": 240000.0,
+   "to": "Closed",
+   "total_wait_s": 240000
+  },
+  {
+   "count": 63,
+   "from": "Approved",
+   "mean_wait_s": 66100.0,
+   "to": "Disbursed",
+   "total_wait_s": 4164300
+  },
+  {
+   "count": 64,
+   "from": "Assessed",
+   "mean_wait_s": 59943.75,
+   "to": "Approved",
+   "total_wait_s": 3836400
+  },
+  {
+   "count": 17,
+   "from": "Assessed",
+   "mean_wait_s": 80629.412,
+   "to": "Rejected",
+   "total_wait_s": 1370700
+  },
+  {
+   "count": 12,
+   "from": "Assessed",
+   "mean_wait_s": 46950.0,
+   "to": "Verified",
+   "total_wait_s": 563400
+  },
+  {
+   "count": 63,
+   "from": "Disbursed",
+   "mean_wait_s": 52038.095,
+   "to": "Closed",
+   "total_wait_s": 3278400
+  },
+  {
+   "count": 15,
+   "from": "Received",
+   "mean_wait_s": 85300.0,
+   "to": "Assessed",
+   "total_wait_s": 1279500
+  },
+  {
+   "count": 69,
+   "from": "Received",
+   "mean_wait_s": 70113.043,
+   "to": "Verified",
+   "total_wait_s": 4837800
+  },
+  {
+   "count": 1,
+   "from": "Rejected",
+   "mean_wait_s": 3600.0,
+   "to": "Approved",
+   "total_wait_s": 3600
+  },
+  {
+   "count": 16,
+   "from": "Rejected",
+   "mean_wait_s": 45281.25,
+   "to": "Closed",
+   "total_wait_s": 724500
+  },
+  {
+   "count": 80,
+   "from": "Verified",
+   "mean_wait_s": 57645.0,
+   "to": "Assessed",
+   "total_wait_s": 4611600
+  },
+  {
+   "count": 10,
+   "from": "Verified",
+   "mean_wait_s": 28380.0,
+   "to": "Received",
+   "total_wait_s": 283800
+  }
+ ],
+ "duplicates_removed": 31,
+ "duration_p50_s": 276000,
+ "duration_p90_s": 636000,
+ "events_in": 526,
+ "open_cases": 4,
+ "rework_cases": 12,
+ "sla_breaches": 39,
+ "variant_count": 13,
+ "variants_top5": [
+  {
+   "count": 41,
+   "variant": "Received>Verified>Assessed>Approved>Disbursed>Closed"
+  },
+  {
+   "count": 14,
+   "variant": "Received>Verified>Assessed>Rejected>Closed"
+  },
+  {
+   "count": 9,
+   "variant": "Received>Verified>Assessed>Verified>Assessed>Approved>Disbursed>Closed"
+  },
+  {
+   "count": 8,
+   "variant": "Verified>Received>Assessed>Approved>Disbursed>Closed"
+  },
+  {
+   "count": 4,
+   "variant": "Received>Assessed>Approved>Disbursed>Closed"
+  }
+ ]
+}
